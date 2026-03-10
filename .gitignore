@@ -1,0 +1,17 @@
+# Resultados e logs gerados pelo Robot Framework
+results/
+logs/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Backup
+backup/
+
+# Variáveis de ambiente
+.env
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
